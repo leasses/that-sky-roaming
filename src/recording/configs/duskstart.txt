@@ -1,0 +1,13 @@
+skipChunks=0
+carryChunks=1
+
+plyr0: //left
+-98.36 ,      69.74 ,   -743.13 chest
+ -111.42 ,      72.16 ,   -717.37 , noplace   //nintedo
+-98.96 ,      69.74 ,   -743.73 chest
+-52.61 181.05 -793.40 //float temple
+plyr1: //right
+ -99.32 ,      69.78 ,   -744.69 
+ -36.36 ,    4898.82 ,   -826.99, noplace   //icecream
+ -100.22 ,      69.78 ,   -744.29 
+ -8.00 ,     -6.70 ,   -725.02//creature

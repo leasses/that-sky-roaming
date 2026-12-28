@@ -1,0 +1,4 @@
+skipChunks=0
+carryChunks=1
+497.78   7.79   572.13
+972.39  167.435  634.79 //StarPinTeleport

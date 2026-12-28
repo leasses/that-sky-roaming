@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# Frida artifacts
+frida-server
+*.so
+*.apk
+*.aab
+*.ipa
+
+# Captures and raw traffic
+*.har
+*.ndjson
+!docs/capture/fixtures/*.har
+!docs/capture/fixtures/_recon/*.ndjson
+
+# Logs and temporary output
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# Local secrets / credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*

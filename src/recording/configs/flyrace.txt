@@ -1,0 +1,6 @@
+skipChunks=0
+
+plyr0://r,cake
+carryChunks=0
+  170.67 ,    1186.57 ,     390.90
+111.5 1047.80 -70.48
