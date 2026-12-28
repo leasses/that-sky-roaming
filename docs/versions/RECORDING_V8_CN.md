@@ -82,11 +82,11 @@ base64（sub_325E8DC）—— 客户端自己完成
 
 ## 3. 文件
 
-- `../../archive/recording/sky_recording_forge_v8_cn.js` — 国服 forge（加密前改写版）
+- `../src/recording/sky_recording_forge_v8_cn.js` — 国服 forge（加密前改写版）
 - 历史诊断/自测脚本未随当前版本保留；如需离线自测，请使用当前 `../../src/recording/sky_recording_forge_v11.js` 或 `../../src/recording/sky_recording_forge_v9_cn.js` 的自测入口。
 
 ```bash
-node --check ../../archive/recording/sky_recording_forge_v8_cn.js
+node --check ../src/recording/sky_recording_forge_v8_cn.js
 ```
 
 ## 4. 备注

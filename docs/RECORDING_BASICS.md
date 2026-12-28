@@ -71,7 +71,7 @@ node --check sky_recording_forge_v11.js
 node --check sky_recording_forge_v9_cn.js
 ```
 
-如需离线自测，请使用 `archive/` 中保留的历史测试脚本，或自行编写 stub。
+如需离线自测，可查看 `src/recording/` 中保留的历史版本脚本，或自行编写 stub。
 
 ---
 

@@ -680,9 +680,9 @@ let s = ''; for (let i = 0; i < u8.length; i++) s += String.fromCharCode(u8[i]);
 |---|---|
 | `../src/recording/sky_recording_forge_v11.js` | 国际服 forge，适配 **0.35.6 (433304)** |
 | `../src/recording/sky_recording_forge_v9_cn.js` | 国服 forge，**适配 0.16.9 (431979)**：hook 请求入队函数 `sub_33ACF60` |
-| `../archive/recording/sky_recording_forge_v8.js` | 国际服旧版 forge（hook HttpClient body 拷贝点） |
-| `../archive/recording/sky_recording_forge_v8_cn.js` | 国服旧版 forge（hook **加密前** `httpBodyHandle`） |
-| `../archive/recording/sky_recording_forge_v9.js` | 早期国际服/国服实验版本，保留作历史参考 |
+| `../src/recording/sky_recording_forge_v8.js` | 国际服旧版 forge（hook HttpClient body 拷贝点） |
+| `../src/recording/sky_recording_forge_v9_cn.js` | 国服旧版 forge（hook **加密前** `httpBodyHandle`） |
+| `../src/recording/sky_recording_forge_v9.js` | 早期国际服/国服实验版本，保留作历史参考 |
 | `../src/recording/sky_host.py` | 主机端：自动识别国服（应用名含"光"）/ 手动 `cn` `intl` 切换 / `l` 序号选配置 |
 | `../src/space/sky_props_forge_v5_cn.js` | 国服空间道具 forge |
 | `../src/space/space_host.py` | 空间道具主机端 |

@@ -40,7 +40,6 @@
 ├── scripts/
 │   ├── start_record.bat                 # 自动启动留影 host
 │   └── start_space.bat                  # 自动启动空间道具 host
-├── archive/                             # 旧版本脚本与历史笔记
 └── tools/
     └── sanitize_captures.py             # 抓包数据脱敏脚本
 ```
@@ -102,7 +101,7 @@ scripts\start_space.bat
 | 留影 host | `src/recording/sky_host.py` | 设备连接、脚本加载、配置切换 |
 | 空间 host | `src/space/space_host.py` | 设备连接、点位计划管理 |
 
-旧版本保留在 `archive/`，不再作为默认入口。
+旧版本脚本与当前版本一起保存在 `src/recording/` 和 `src/space/`；`sky_host.py` / `space_host.py` 默认只加载当前版本。
 
 ---
 
